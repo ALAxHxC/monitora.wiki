@@ -17,6 +17,7 @@
 }
 ```
 
+* Ejemplo de objeto
 
 ```
 {
